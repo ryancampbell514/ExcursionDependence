@@ -1,6 +1,6 @@
 # ExcursionDependence
 
-This repository is for reproduction of the results and figures in the manuscript "Analysis of spatial extreme events via excursion set geometry" by Ryan Campbell, Elena Di Bernardino, and Thomas Opitz.
+This repository is for reproduction of the results and figures in the manuscript ["Analysis of spatial extreme events via excursion set geometry"](https://arxiv.org/abs/2611.39846){:target="_blank"} by Ryan Campbell, Elena Di Bernardino, and Thomas Opitz.
 
 
 ## Dependencies
